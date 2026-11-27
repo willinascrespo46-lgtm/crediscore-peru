@@ -2,6 +2,8 @@
 
 Sistema end-to-end de evaluación de riesgo crediticio minorista calibrado al mercado peruano (operaciones en `S/`). Implementa el estándar regulatorio de banca (SBS / Basilea) combinando discretización mediante **Weight of Evidence (WOE)**, selección de variables por **Information Value (IV)**, **Regresión Logística escalada a Scorecard (300–850 pts)** y cálculo en tiempo real de **Pérdida Esperada ($EL = PD \times LGD \times EAD$)**.
 
+🔗 **Demo Interactivo en Vivo:** [Probar CrediScore Perú en Streamlit](https://crediscore-peru-agiygcqmohsnczrcjlnjrb.streamlit.app/)
+
 ## Arquitectura y Resultados Técnicos
 * **Dataset y Validación Temporal (OOT):** 40,000 solicitudes de crédito personal con split temporal estricto (80% entrenamiento / 20% validación *Out-of-Time* sobre los meses más recientes) y tasa de incumplimiento (`default > 90 días`) de 19.30%.
 * **Motor Matemático WOE / IV (`src/02_woe_iv_engine.py`):** Transformador personalizado compatible con `scikit-learn` que discretiza variables financieras y filtra predictores con $\text{IV} \ge 0.02$ sin *data leakage*.
