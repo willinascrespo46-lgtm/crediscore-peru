@@ -1,0 +1,112 @@
+{
+  "train": {
+    "roc_auc": 0.7161,
+    "gini": 0.4323,
+    "ks": 0.3171,
+    "ks_threshold_pd": 0.2009
+  },
+  "oot": {
+    "roc_auc": 0.7053,
+    "gini": 0.4107,
+    "ks": 0.2989,
+    "ks_threshold_pd": 0.1886
+  },
+  "iv_ranking": [
+    {
+      "variable": "dias_mora_max_12m",
+      "iv": 0.27,
+      "poder_predictivo": "Medio",
+      "num_bins": 5
+    },
+    {
+      "variable": "antiguedad_laboral_meses",
+      "iv": 0.0947,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "consultas_buro_6m",
+      "iv": 0.0708,
+      "poder_predictivo": "Débil",
+      "num_bins": 4
+    },
+    {
+      "variable": "utilizacion_linea_tc",
+      "iv": 0.0695,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "ratio_cuota_ingreso",
+      "iv": 0.0429,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "num_entidades_deuda",
+      "iv": 0.0315,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "plazo_meses",
+      "iv": 0.028,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "edad",
+      "iv": 0.0272,
+      "poder_predictivo": "Débil",
+      "num_bins": 5
+    },
+    {
+      "variable": "tipo_vivienda",
+      "iv": 0.0157,
+      "poder_predictivo": "Descartada",
+      "num_bins": 3
+    },
+    {
+      "variable": "monto_solicitado_pen",
+      "iv": 0.0079,
+      "poder_predictivo": "Descartada",
+      "num_bins": 5
+    },
+    {
+      "variable": "ingreso_mensual_pen",
+      "iv": 0.001,
+      "poder_predictivo": "Descartada",
+      "num_bins": 5
+    }
+  ],
+  "band_summary": [
+    {
+      "banda_riesgo": "D - Alto Riesgo (<565)",
+      "solicitudes": 1297,
+      "tasa_default_real": 0.40786430223592907,
+      "pd_promedio": 0.4332276748277114,
+      "score_promedio": 532.9460292983808
+    },
+    {
+      "banda_riesgo": "C - Riesgo Medio-Alto (565-605)",
+      "solicitudes": 2146,
+      "tasa_default_real": 0.23299161230195714,
+      "pd_promedio": 0.22867697780963048,
+      "score_promedio": 587.9543336439888
+    },
+    {
+      "banda_riesgo": "B - Riesgo Moderado (606-645)",
+      "solicitudes": 2770,
+      "tasa_default_real": 0.14007220216606497,
+      "pd_promedio": 0.13553578422590082,
+      "score_promedio": 624.9476534296028
+    },
+    {
+      "banda_riesgo": "A - Bajo Riesgo (>645)",
+      "solicitudes": 1787,
+      "tasa_default_real": 0.07610520425293789,
+      "pd_promedio": 0.06996339418212674,
+      "score_promedio": 668.758254057079
+    }
+  ]
+}
